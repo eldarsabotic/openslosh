@@ -1,0 +1,17 @@
+file,cartridge,mass_g,commanded_amplitude_mm,frequency_range_hz,start_time,use
+octet_heavy_sweep_20261226_181315.csv,Heavy Octet,295,2.0,1.80 to 3.40,2026-12-26 18:13,"scatter, Figure A1"
+octet_heavy_sweep_20261226_184358.csv,Heavy Octet,295,2.0,1.80 to 3.40,2026-12-26 18:43,"scatter, Figure A1"
+xcell2_sweep_20261226_191834.csv,X-cell,100,2.0,1.80 to 3.40,2026-12-26 19:18,not used in the paper
+ringset_sweep_20261226_193706.csv,Ring set,98,2.0,1.80 to 3.40,2026-12-26 19:37,"scatter, Figure A1"
+ringset_sweep_20261226_195647.csv,Ring set,98,2.0,1.80 to 3.40,2026-12-26 19:56,"scatter, Figure A1"
+ringset_a3p5_sweep_20261226_201600.csv,Ring set,98,3.5,1.80 to 3.40,2026-12-26 20:16,"extra run without tape, section 4.2"
+xcell2_a3p5_sweep_20261226_203259.csv,X-cell,100,3.5,1.80 to 3.40,2026-12-26 20:32,"main test, run 1, without tape"
+ringset_a3p5_sweep_20261226_210028.csv,Ring set,98,3.5,1.80 to 3.40,2026-12-26 21:00,main test
+ringset_high_a3p0_sweep_20261226_214623.csv,Ring set,98,3.0,3.20 to 4.00,2026-12-26 21:46,"extra test, second resonance"
+xcell2_high_a3p0_sweep_20261226_220021.csv,X-cell,100,3.0,3.20 to 4.00,2026-12-26 22:00,"extra test, second resonance"
+gyroid_a3p5_sweep_20261226_221401.csv,Gyroid,259,3.5,1.80 to 3.40,2026-12-26 22:14,main test
+octet_heavy_a3p5_sweep_20261226_223602.csv,Heavy Octet,295,3.5,1.80 to 3.40,2026-12-26 22:36,main test
+octet_light_a3p5_sweep_20261226_225557.csv,Light Octet,206,3.5,1.80 to 3.40,2026-12-26 22:55,main test
+schwarz_d_a3p5_sweep_20261226_231403.csv,Schwarz D,306,3.5,1.80 to 3.40,2026-12-26 23:14,main test
+kelvin_a3p5_sweep_20261226_233654.csv,Kelvin,279,3.5,1.80 to 3.40,2026-12-26 23:36,main test
+xcell2_repeat_a3p5_sweep_20261226_235608.csv,X-cell,100,3.5,1.80 to 3.40,2026-12-26 23:56,"main test, run 2"

@@ -1,0 +1,30 @@
+cartridge,frequency_hz,gain_mm_per_mm
+Ring set,3.20,1.665
+Ring set,3.25,1.168
+Ring set,3.30,0.817
+Ring set,3.35,0.719
+Ring set,3.40,2.026
+Ring set,3.45,1.876
+Ring set,3.50,2.548
+Ring set,3.55,5.249
+Ring set,3.60,5.693
+Ring set,3.65,4.348
+Ring set,3.70,4.397
+Ring set,3.75,4.209
+X-cell,3.20,2.055
+X-cell,3.25,2.065
+X-cell,3.30,2.087
+X-cell,3.35,2.128
+X-cell,3.40,2.075
+X-cell,3.45,1.888
+X-cell,3.50,3.528
+X-cell,3.55,4.416
+X-cell,3.60,4.211
+X-cell,3.65,3.732
+X-cell,3.70,3.560
+X-cell,3.75,3.374
+X-cell,3.80,3.110
+X-cell,3.85,2.870
+X-cell,3.90,2.536
+X-cell,3.95,2.207
+X-cell,4.00,2.186

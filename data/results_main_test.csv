@@ -1,0 +1,9 @@
+cartridge;weight_g;average_gain_2.0_2.9Hz_rms;highest_gain_up_to_3Hz;at_Hz;highest_gain_3.0_to_3.4Hz;at_Hz;file
+Ring set;98;1.75;2.49;2.35;4.23;3.35;ringset_a3p5_sweep_20261226_210028.csv
+X-cell run 1;100;2.08;2.48;2.70;2.35;3.40;xcell2_a3p5_sweep_20261226_203259.csv
+X-cell run 2;100;2.06;2.84;2.60;2.56;3.35;xcell2_repeat_a3p5_sweep_20261226_235608.csv
+Kelvin;279;2.43;2.90;2.75;5.33;3.40;kelvin_a3p5_sweep_20261226_233654.csv
+Gyroid;259;2.54;3.18;2.10;;;gyroid_a3p5_sweep_20261226_221401.csv
+Light Octet;206;2.64;3.59;2.60;4.66;3.40;octet_light_a3p5_sweep_20261226_225557.csv
+Heavy Octet;295;2.78;3.42;2.65;5.27;3.40;octet_heavy_a3p5_sweep_20261226_223602.csv
+Schwarz D;306;2.85;3.18;2.20;5.20;3.40;schwarz_d_a3p5_sweep_20261226_231403.csv
